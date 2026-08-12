@@ -1,0 +1,39 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Everburn">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="60%" r="55%">
+      <stop offset="0%" stop-color="#F6B33B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F6B33B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="64" y1="18" x2="64" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCE39A"/>
+      <stop offset="45%" stop-color="#F6B33B"/>
+      <stop offset="100%" stop-color="#E8542A"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="64" y1="52" x2="64" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF7E0"/>
+      <stop offset="100%" stop-color="#F6B33B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- soft glow -->
+  <circle cx="64" cy="70" r="58" fill="url(#glow)"/>
+
+  <!-- mycelium / network at the base -->
+  <g stroke="#E8853A" stroke-width="1.6" stroke-linecap="round" opacity="0.85">
+    <path d="M64 96 L30 108" />
+    <path d="M64 96 L98 108" />
+    <path d="M64 96 L46 112" />
+    <path d="M64 96 L82 112" />
+  </g>
+  <g fill="#F6B33B">
+    <circle cx="30" cy="108" r="3.4"/>
+    <circle cx="98" cy="108" r="3.4"/>
+    <circle cx="46" cy="112" r="2.6"/>
+    <circle cx="82" cy="112" r="2.6"/>
+  </g>
+
+  <!-- flame / ember -->
+  <path d="M64 16 C60 33 43 43 43 66 C43 85 53 98 64 98 C75 98 85 86 85 66 C85 51 78 45 74 39 C73 48 67 50 68 41 C69 33 66 24 64 16 Z" fill="url(#flame)"/>
+  <!-- inner flame -->
+  <path d="M64 52 C60 61 55 70 60 81 C63 88 72 87 73 78 C74 70 68 66 68 60 C66 65 62 63 64 52 Z" fill="url(#inner)"/>
+</svg>
